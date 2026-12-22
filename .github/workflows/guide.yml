@@ -13,5 +13,5 @@ jobs:
       - name: Check decision labels
         run: |
           for label in APPROVE VERIFY DECLINE; do
-            grep -q "^- ${label}:" decisions.md || exit 1
+            grep -q "^[*-] ${label}:" decisions.md || exit 1
           done
